@@ -1,0 +1,21 @@
+{
+  "name": "XConnect",
+  "identifier": "id.xconnect.source",
+  "iconURL": "https://raw.githubusercontent.com/histroxtt/XConnect-releases/main/icon-1024.png",
+  "apps": [
+    {
+      "name": "XConnect",
+      "bundleIdentifier": "id.xconnect.app",
+      "developerName": "histroxtt",
+      "subtitle": "Map, motorcycle data and music on the Yamaha dash",
+      "version": "0.1.103",
+      "versionDate": "2026-11-30",
+      "versionDescription": "Version 0.1.103",
+      "downloadURL": "https://github.com/histroxtt/XConnect-releases/releases/download/v0.1.103/XConnect.ipa",
+      "localizedDescription": "XConnect for the Yamaha TFT dash.",
+      "iconURL": "https://raw.githubusercontent.com/histroxtt/XConnect-releases/main/icon-1024.png",
+      "size": 19843213
+    }
+  ],
+  "news": []
+}
